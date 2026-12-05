@@ -1,0 +1,22 @@
+LA1B NOTES - My development environment
+Name / class: Abdullah Nu'aim Bin Mohd Noor / [21DIT26F1249]
+
+1. Software and its purpose
+VS Code                : Tempat untuk tulis, edit dan susun semua kod projek (HTML, CSS, JS, PHP).
+Live Server (extension): Untuk tengok hasil web terus di browser dan dia auto-refresh bila kita save kod.
+Browser + DevTools     : Chrome/Edge untuk buka web, dan Inspect/DevTools untuk check kod atau test ubah warna dan network.
+XAMPP (Apache)         : Server dalam laptop sendiri (localhost) supaya kod PHP boleh jalan.
+Bootstrap CSS + JS     : Kod design yang dah siap pakai supaya web nampak kemas dan cantik tanpa tulis CSS dari kosong.
+Bootstrap Icons        : Untuk masukkan ikon-ikon kecil dalam web dengan senang.
+
+2. Live Server vs Apache (XAMPP)
+Live Server address    : http://127.0.0.1:5500/LA1B/index.html
+Apache address         : http://localhost/dfk20013/LA1B/
+masa.php on Apache     : Berjaya keluar masa, dan saat dia berubah setiap kali tekan refresh. Bila tengok View Source, kod PHP tak nampak.
+masa.php on Live Server: Tak jadi, browser terus ter-download fail masa.php tu sebab Live Server tak boleh baca PHP.
+
+3. CDN vs local copy
+CDN bootstrap.min.css blocked, my page looked : Terus jadi kosong dan tak cantik, keluar tulisan biasa dengan butang hitam putih je.
+Local css/bootstrap.min.css, my page looked  : Design web masih cantik dan kemas macam biasa walaupun Wi-Fi ditutup.
+One good point of a CDN                      : Senang dan cepat sebab terus guna link internet, tak payah download fail masuk folder.
+One good point of a local copy               : Web tetap cantik dan boleh buka macam biasa walaupun laptop takde line internet.
