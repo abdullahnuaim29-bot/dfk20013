@@ -1,0 +1,24 @@
+LA1C RESULTS — Plain HTML vs Bootstrap
+Name / class: ABDULLAH NU'AIM BIN MOHD NOOR 21DIT26F1349
+
+Part     | What changed with Bootstrap                                              | Classes that did it
+Buttons  | Ada warna latar, bucu melengkung, jarak kemas & kesan hover              | btn, btn-primary, btn-outline-secondary, btn-success
+Card     | Ada bingkai kotak, bucu melengkung & susunan teks/gambar kemas           | card, card-img-top, card-body, card-title, card-text
+Table    | Garisan kemas, warna baris berselang-seli & boleh skrol di telefon       | table, table-striped, table-hover, table-responsive
+Grid     | Susunan kotak berubah automatik ikut saiz skrin (1, 2, 4 lajur)          | row, col-12, col-md-6, col-lg-3
+Navbar   | Pautan jadi bar menu melintang & bertukar jadi ikon ☰ di telefon         |  navbar, navbar-expand-lg, navbar-toggler, navbar-collapse
+Alert    | Kotak mesej berwarna & boleh ditutup bila klik butang ×                  | alert, alert-warning, alert-dismissible, btn-close
+Modal    |  Muncul sebagai tetingkap pop-up di tengah skrin bila butang diklik      |  modal, fade, modal-dialog, modal-content, modal-body
+
+At phone width (375 px):
+- Plain blocks     : Susunan nampak berselerak, terlalu rapat, teks dan jadual melimpah keluar dari skrin (perlu skrol ke tepi), serta gambar terlalu besar.
+- Bootstrap blocks :  Semua elemen disusun menegak (1 lajur) dengan kemas, gambar mengecil mengikut lebar skrin, menu bertukar menjadi ikon ☰, dan tiada kandungan melimpah keluar.
+
+Parts that needed Bootstrap JavaScript (bootstrap.bundle.min.js):
+-  Navbar (butang menu ☰ untuk buka/tutup pautan pada skrin kecil), Alert (butang × untuk menutup kotak amaran), dan Modal (untuk memaparkan serta menutup tetingkap pop-up).
+
+Which classes made the biggest difference, and why?
+-  Kelas sistem Grid seperti row, col-*, container, dan img-fluid kerana ia menjadikan keseluruhan susun atur laman web responsif secara automatik daripada skrin komputer kepada skrin telefon (375 px).
+
+One situation where Bootstrap might not be the best choice:
+-  Apabila membina laman web yang memerlukan reka bentuk yang sangat unik dan kreatif kerana gaya lalai Bootstrap kelihatan seragam dan memerlukan banyak kerja mengubah suai semula kod CSS asalnya.
